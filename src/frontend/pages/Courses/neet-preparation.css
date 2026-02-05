@@ -1,0 +1,151 @@
+/* NEET Preparation Page Styles */
+.neet-page {
+  min-height: 100vh;
+}
+
+.course-hero {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #4a1548 100%);
+  color: white;
+  padding: 6rem 0 4rem;
+  text-align: center;
+}
+
+.hero-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.course-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  backdrop-filter: blur(10px);
+}
+
+.course-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.course-subtitle {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .course-hero {
+    padding: 4rem 0 3rem;
+  }
+  
+  .course-title {
+    font-size: 2rem;
+  }
+  
+  .course-subtitle {
+    font-size: 1.125rem;
+  }
+}
+
+.jp-cta {
+  margin-top: 34px;
+  border-radius: 16px;
+  padding: 22px 24px;
+  color: #ffffff;
+  background: #370b3b;
+  box-shadow: 0 26px 60px rgba(55, 11, 59, 0.45);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.jp-page.jp-page--neet .jp-cta {
+  background: #370b3b;
+  box-shadow: 0 26px 60px rgba(55, 11, 59, 0.45);
+}
+
+.jp-cta__title {
+  margin: 0 0 6px;
+  font-family: Lexend, Inter, system-ui, sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.jp-cta__text {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 12.5px;
+  max-width: 420px;
+  line-height: 1.45;
+}
+
+.jp-cta__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ================================
+   JP HERO LAYOUT FIX (NEET = image RIGHT)
+   ================================ */
+
+.jp-page.jp-page--neet .jp-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  min-height: 360px;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  background: #370b3b;
+  box-shadow: 0 26px 60px rgba(55, 11, 59, 0.35);
+}
+
+.jp-page.jp-page--neet .jp-hero__image {
+  flex: 0 0 58%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 18px;
+  margin: 18px;
+  background-color: #ffffff;
+}
+
+.jp-page.jp-page--neet .jp-hero__content {
+  flex: 1;
+  padding: 42px 10px 42px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .jp-page.jp-page--neet .jp-hero {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .jp-page.jp-page--neet .jp-hero__image {
+    flex: none;
+    height: 260px;
+    margin: 16px;
+  }
+
+  .jp-page.jp-page--neet .jp-hero__content {
+    padding: 10px 18px 22px;
+  }
+}

@@ -1,0 +1,480 @@
+.cu-page {
+  background: #ece4ed;
+  min-height: 100vh;
+  padding: 2.5rem 0 4rem;
+  color: #370b3b;
+}
+
+.cu-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.cu-hero {
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+.cu-hero__title {
+  font-size: clamp(2.75rem, 3.5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  font-family: "Lexend", system-ui, sans-serif;
+  color:#370b3b;
+}
+
+.cu-hero__subtitle {
+  margin: 0 auto;
+  max-width: 640px;
+  line-height: 1.6;
+  color: #4a4f65;
+}
+
+.cu-quick {
+  margin: 2rem 0 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.cu-quickCard {
+  background: #d6c3d9;
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #370b3b;
+  text-decoration: none;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06);
+  border: 1px solid #370b3b
+
+}
+
+.cu-quickIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #e0f2fe;
+  display: grid;
+  place-items: center;
+  font-size: 1.35rem;
+  color: #370b3b;
+}
+
+.cu-quickIcon--green {
+  background: #ebf7f0;
+  color: #0f9d58;
+}
+
+.cu-quickText {
+  display: flex;
+  flex-direction: column;
+}
+
+.cu-quickSmall {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #637094;
+}
+
+.cu-quickBold {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.cu-quickBold--green {
+  color: #0f9d58;
+}
+
+.cu-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem;
+}
+
+.cu-formCard,
+.cu-right {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 25px 50px rgba(15, 23, 42, 0.08);
+}
+
+.cu-formHead {
+  margin-bottom: 1.5rem;
+}
+
+.cu-formTitle {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.cu-formSub {
+  margin: 0.4rem 0 0;
+  color: #56617e;
+  font-size: 0.95rem;
+}
+
+.cu-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cu-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cu-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #637094;
+}
+
+.cu-input,
+.cu-textarea {
+  border: 1px solid #dfe5f3;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cu-input:focus,
+.cu-textarea:focus {
+  outline: none;
+  border-color: #0f49bd;
+  transform: translateY(-1px);
+}
+
+.cu-textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.cu-row2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.cu-btnPrimary {
+  background: #370b3b;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.85rem 1.3rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cu-btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(15, 73, 189, 0.35);
+}
+
+.cu-sendIcon {
+  font-size: 1rem;
+}
+
+.cu-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cu-map {
+  border-radius: 18px;
+  box-shadow: 0 25px 40px rgba(15, 23, 42, 0.15);
+  overflow: hidden;
+  padding: 0;
+  background: #fefefe;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+.cu-map iframe {
+  width: 100%;
+  border: none;
+  min-height: 220px;
+  display: block;
+}
+
+.cu-mapBtn {
+  background: #370b3b;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 1rem 1.5rem;
+  align-self: flex-start;
+  transition: background 0.2s ease;
+}
+
+.cu-mapBtn:hover {
+  background: #0d3c94;
+}
+
+.cu-centers {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cu-centersTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.cu-centerCard {
+  border-radius: 18px;
+  padding: 1.3rem;
+  border: 1px solid #e4e7ef;
+  background: #fdfdfd;
+  box-shadow: 0 15px 30px rgba(15, 23, 42, 0.06);
+}
+
+.cu-centerCard--primary {
+  border-color: rgba(31, 102, 255, 0.35);
+}
+
+.cu-centerCard--accent {
+  border-color: rgba(244, 143, 177, 0.4);
+}
+
+.cu-centerTop {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.cu-centerName {
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.cu-tag {
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.cu-tag--primary {
+  background: rgba(31, 102, 255, 0.12);
+  color: #0f49bd;
+}
+
+.cu-tag--accent {
+  background: rgba(244, 143, 177, 0.18);
+  color: #cb1f72;
+}
+
+.cu-infoRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.4rem;
+  color: #616a85;
+}
+
+.cu-infoRow span:first-child {
+  color: #0f49bd;
+}
+
+.cu-cta {
+  margin-top: 3rem;
+  position: relative;
+  background: #370b3b;
+  border-radius: 28px;
+  padding: 3rem 1rem 2rem;
+  overflow: hidden;
+  color: #fff;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.35);
+}
+
+.cu-ctaGlow {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0.25;
+}
+
+.cu-ctaGlow--left {
+  background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.5), transparent 55%);
+}
+
+.cu-ctaGlow--right {
+  background: radial-gradient(circle at 75% 30%, rgba(255, 255, 255, 0.35), transparent 60%);
+}
+
+.cu-ctaInner {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.cu-ctaInner h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.cu-ctaInner p {
+  margin: 0.75rem 0 1.5rem;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.cu-ctaActions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cu-ctaPrimary,
+.cu-ctaGhost {
+  border-radius: 999px;
+  padding: 0.9rem 1.8rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.cu-ctaPrimary {
+  background: #fff;
+  color: #370b3b;
+}
+
+.cu-ctaGhost {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: #fff;
+}
+
+.cu-ctaPrimary:hover,
+.cu-ctaGhost:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .cu-main {
+    grid-template-columns: 1fr;
+  }
+  .cu-row2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .cu-spotlight,
+  .cu-ctaInner {
+    padding: 0 1rem;
+  }
+}
+
+html[data-theme="dark"] .cu-page {
+  background: #02030a;
+  color: #f8fafc;
+}
+
+html[data-theme="dark"] .cu-hero__subtitle,
+html[data-theme="dark"] .cu-formSub,
+html[data-theme="dark"] .cu-centerInfo,
+html[data-theme="dark"] .cu-ctaInner p {
+  color: rgba(248, 250, 252, 0.72);
+}
+
+html[data-theme="dark"] .cu-quickCard,
+html[data-theme="dark"] .cu-formCard,
+html[data-theme="dark"] .cu-right,
+html[data-theme="dark"] .cu-map,
+html[data-theme="dark"] .cu-centerCard,
+html[data-theme="dark"] .cu-cta {
+  background: #0b1220;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .cu-mapOverlay,
+html[data-theme="dark"] .cu-ctaGlow {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+html[data-theme="dark"] .cu-quickIcon {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+html[data-theme="dark"] .cu-quickIcon--green {
+  background: rgba(22, 163, 74, 0.2);
+}
+
+html[data-theme="dark"] .cu-input,
+html[data-theme="dark"] .cu-textarea {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+html[data-theme="dark"] .cu-mapBtn {
+  background: #1f66ff;
+  color: #fff;
+}
+
+html[data-theme="dark"] .cu-ctaPrimary {
+  background: #fff;
+  color: #0b1220;
+}
+
+html[data-theme="dark"] .cu-ctaGhost {
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+html[data-theme="dark"] .cu-hero {
+  color: #f8fafc;
+}
+
+html[data-theme="dark"] .cu-quickSmall,
+html[data-theme="dark"] .cu-quickBold,
+html[data-theme="dark"] .cu-centerName,
+html[data-theme="dark"] .cu-tag {
+  color: #f1f5ff;
+}
+
+html[data-theme="dark"] .cu-mapBg {
+  filter: none;
+  opacity: 0.7;
+}
+
+html[data-theme="dark"] .cu-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: #02030a;
+  z-index: -1;
+}

@@ -1,0 +1,475 @@
+.home-page {
+  background: #ece4ed;
+  min-height: 100vh;
+  color: #0f172a;
+}
+
+html[data-theme="dark"] .home-page {
+  background: #02030a;
+  color: #e5e7eb;
+}
+
+.metrics-section {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #d6c3d9;
+  border-radius: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+  color: #370b3b;
+}
+
+html[data-theme="dark"] .metrics-section {
+  background: #0b1220;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .metric-label {
+  color: #a3aab7;
+}
+
+html[data-theme="dark"] .metric-value {
+  color: #f8fafc;
+}
+
+.metric {
+  text-align: center;
+}
+
+.metric-value {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: #370b3b;
+}
+
+.metric-label {
+  margin: 0;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  color: #370b3b;
+}
+
+html[data-theme="dark"] .courses-section {
+  background: #05060c;
+}
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.section-heading h2 {
+  margin: 2rem 1rem 4rem 1rem;
+  font-size: 2.3rem;
+  font-family: var(--font-family-heading);
+}
+
+.section-heading p {
+  color: #6b7280;
+}
+
+html[data-theme="dark"] .section-heading p {
+  color: #94a3b8;
+}
+
+.modes-section {
+  background: #ebf2ff;
+  padding: 3rem 2.5rem;
+  border-radius: 2.25rem;
+  border: 1px solid #c0d3fb;
+  box-shadow: 0 12px 45px rgba(15, 23, 42, 0.08);
+  margin: 3rem auto;
+  max-width: 1500px;
+}
+
+.modes-wrap {
+  display: grid;
+  grid-template-columns: 1.1fr 1.9fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.modes-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  text-align: center;
+}
+
+.modes-text h2 {
+  margin: 0;
+  font-size: 2.3rem;
+  font-family: var(--font-family-heading);
+  color: #0e1d42;
+  line-height: 1.2;
+}
+
+.modes-text p {
+  margin: 0.5rem 0 0;
+  color: #4f5a6b;
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+.mode-illustration {
+  width: 440px;
+  height: 340px;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid #370b3b;
+  background: #fff;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.15);
+}
+
+.mode-illustration img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hybrid-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.2rem;
+  background: #d6c3d9;
+  color: #370b3b;
+  border-radius: 999px;
+  font-weight: 600;
+  width: fit-content;
+  border-color: #370b3b;
+}
+
+.hybrid-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: rgba(11, 99, 255, 0.12);
+  color: #370b3b;
+}
+
+.modes-right {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(250px, 1fr));
+  gap: 1.75rem;
+  justify-items: stretch;
+}
+
+.mode-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 1.35rem;
+  border: 2px solid #370b3b;
+  box-shadow: 0 26px 42px rgba(15, 23, 42, 0.15);
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+  min-height: 180px;
+  min-width: 280px;
+
+}
+
+.mode-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #e0f2fe;
+  display: grid;
+  place-items: center;
+  color: #0d6efd;
+  flex-shrink: 0;
+}
+
+.mode-content h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.mode-content p {
+  margin: 0.45rem 0 0;
+  color: #475467;
+  line-height: 1.55;
+  font-size: 0.92rem;
+}
+
+html[data-theme="dark"] .modes-section {
+  background: #071022;
+  border-color: rgba(148, 163, 184, 0.18);
+}
+
+html[data-theme="dark"] .modes-text h2 {
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .modes-text p {
+  color: #a3aab7;
+}
+
+html[data-theme="dark"] .hybrid-pill {
+  background: rgba(89, 166, 255, 0.14);
+  color: #9cc9ff;
+}
+
+html[data-theme="dark"] .hybrid-icon {
+  background: rgba(89, 166, 255, 0.18);
+  color: #9cc9ff;
+}
+
+html[data-theme="dark"] .mode-card {
+  background: #0a0f1c;
+  border-color: rgba(148, 163, 184, 0.18);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .mode-content h3 {
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .mode-content p {
+  color: #a3aab7;
+}
+
+@media (max-width: 900px) {
+  .modes-wrap {
+    grid-template-columns: 1fr;
+  }
+  .modes-right {
+    grid-template-columns: 1fr;
+  }
+  .modes-left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .mode-illustration {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.courses-section {
+  padding: 2.5rem 0 1rem;
+}
+
+.courses-grid {
+  display: flex;
+  gap: 0.9rem;
+  max-width: 1500px;
+  padding: 0 1% 1rem;
+  margin: 0 auto;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  flex-wrap: nowrap;
+}
+
+.courses-grid .course-card {
+  flex: 0 0 230px;
+  scroll-snap-align: start;
+}
+
+.courses-grid .course-card {
+  background: #d6c3d9;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 10px 10px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  border-color: #370b3b;
+}
+
+.courses-grid .course-image {
+  height: 220px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.courses-grid .course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.courses-grid .course-card .course-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.courses-grid .course-card h3 {
+  margin: 0.5rem 0 0.35rem;
+}
+
+.courses-grid .course-card p {
+  color: #475467;
+  margin-bottom: 0.9rem;
+}
+
+.courses-grid .course-card .course-cta {
+  align-self: flex-start;
+  padding: 0.55rem 1.35rem;
+  border-radius: 999px;
+  border: none;
+  background: #370b3b;
+  color: #fff;
+  font-weight: 600;
+  transition: transform 0.2s ease;
+}
+
+.courses-grid .course-card .course-cta:hover {
+  transform: translateY(-2px);
+}
+
+.cta-section {
+  background: #370b3b;
+  color: #ffffff;
+  max-width: 1160px;
+  margin: 3rem auto;
+  border-radius: 26px;
+  padding: 2.2rem 2.4rem;
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.22);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+.cta-section > div:first-child {
+  text-align: center;
+}
+
+.cta-section h2 {
+  margin: 0;
+  font-size: 2.3rem;
+  font-family: var(--font-family-heading);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.cta-section p {
+  margin: 0.85rem auto 0;
+  max-width: 620px;
+  line-height: 1.6;
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.cta-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: nowrap;
+}
+
+.btn {
+  border-radius: 12px;
+  padding: 0.65rem 1.3rem;
+  font-weight: 700;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  white-space: nowrap;
+}
+
+#cta-journey {
+  background: #370b3b;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.96;
+}
+
+.btn.primary {
+  background: #ffffff;
+  color: #0d6efd;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+.btn.secondary {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 900px) {
+  .cta-section {
+    grid-template-columns: 1fr;
+    row-gap: 1.2rem;
+    padding: 2rem 1.5rem;
+    margin: 2rem 1rem;
+  }
+
+  .cta-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+html[data-theme="dark"] #cta-journey {
+  background: #370b3b;
+}
+
+/* Force CTA secondary button to look like a button */
+.cta-section .btn.secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.65rem 1.3rem;
+  border-radius: 12px;
+
+  background: transparent;
+  color: #ffffff;
+
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.cta-section .btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 2rem;
+  }
+
+  .metrics-section {
+    padding: 1rem;
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem 1rem;
+  }
+
+  .courses-grid .course-image {
+    height: 200px;
+  }
+}

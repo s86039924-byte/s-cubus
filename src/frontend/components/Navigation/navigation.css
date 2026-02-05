@@ -1,0 +1,330 @@
+/*
+  Navigation styles inspired by code.html (Tailwind version).
+  Goal: sticky header, translucent background + blur, max-width 1280 container,
+  navy/primary color system.
+*/
+
+:root {
+  --sc-primary: #370b3b;
+  --sc-primary-hover: #370b3b;
+  --sc-bg-light: #f6f7f8;
+  --sc-navy: #0d141b;
+  --sc-border: #e7edf3;
+  --sc-text-muted: #64748b;
+  --sc-white: #ffffff;
+  --sc-radius-lg: 12px;
+  --sc-shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+
+  --sc-font-display: "Lexend", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --sc-font-body: "Noto Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 1px solid var(--sc-border);
+  background: rgba(248, 250, 252, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: box-shadow 180ms ease, background 180ms ease;
+}
+
+.navbar.scrolled {
+  box-shadow: var(--sc-shadow-md);
+}
+
+.nav-container {
+  width: 100%;
+  margin: 0;
+  padding:0 rem ;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* 🔑 KEY FIX */
+}
+
+/* =========================
+   LEFT: LOGO (hard aligned)
+========================= */
+.logo-link {
+  text-decoration: none;
+  font-weight: 800;
+  color: var(--sc-navy);
+
+  /* 🔑 FORCE LEFT ANCHOR */
+  flex-shrink: 0;
+}
+
+.logo-img {
+  height: 90px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 1.7rem;
+  white-space: nowrap;
+}
+
+/* =========================
+   CENTER: NAV LINKS
+========================= */
+.nav-menu {
+  display: none;
+  gap: 1rem;
+  margin: 0 auto;
+  font-family: var(--sc-font-display);
+}
+
+.nav-link {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--sc-navy);
+  text-decoration: none;
+  padding: 0.35rem 0.5rem;
+  border-radius: 8px;
+  transition: color 150ms ease, background 150ms ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #370b3b;
+  background: #d6c3d9;
+}
+
+/* =========================
+   RIGHT: ACTIONS
+========================= */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* =========================
+   DESKTOP
+========================= */
+@media (min-width: 1024px) {
+  .nav-menu {
+    display: flex;
+  }
+
+  .mobile-toggle {
+    display: none;
+  }
+
+  .contact-button {
+    display: inline-flex;
+  }
+}
+
+/* 🧠 WHY THIS WORKS (IMPORTANT)
+   Problem    Old Behavior    New Behavior
+   Logo not at corner    Floats with menu    Hard left anchored
+   No Home    Missing in data    Added explicitly
+   Navbar balance    Random spacing    3-zone layout
+   Responsive    Fragile    Stable
+*/
+
+.contact-button {
+  display: none;
+  text-decoration: none;
+  color: var(--sc-white);
+  background: #2c0437;
+  height: 44px;
+  padding: 0 1.5rem;
+  border-radius: 10px;
+  font-family: var(--sc-font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  display: inline-flex;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.contact-button:hover {
+  background: #3a0850;
+  transform: translateY(-1px);
+}
+
+.contact-button svg {
+  width: 18px;
+  height: 18px;
+  margin-left: 0.4rem;
+  color: #34d399;
+  fill: #34d399;
+}
+
+.theme-toggle {
+  width: 56px;
+  height: 28px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  position: relative;
+  transition: transform 160ms ease;
+  margin-right: 0.25rem;
+}
+
+.theme-toggle::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle[aria-pressed="true"]::after {
+  transform: translateX(26px);
+}
+
+.mobile-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--sc-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  color: var(--sc-navy);
+}
+
+.hamburger {
+  width: 18px;
+  height: 12px;
+  position: relative;
+}
+
+.hamburger::before,
+.hamburger::after,
+.hamburger span {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: currentColor;
+  border-radius: 999px;
+}
+
+.hamburger::before {
+  top: 0;
+}
+
+.hamburger span {
+  top: 5px;
+}
+
+.hamburger::after {
+  bottom: 0;
+}
+
+/* Mobile Drawer */
+.mobile-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.5);
+  z-index: 1100;
+}
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: min(92vw, 360px);
+  background: var(--sc-white);
+  border-left: 1px solid var(--sc-border);
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  box-shadow: 0 30px 60px rgba(2, 6, 23, 0.25);
+}
+
+.mobile-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.mobile-close {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--sc-border);
+  background: rgba(248, 250, 252, 0.9);
+  cursor: pointer;
+}
+
+.mobile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+
+.mobile-link {
+  padding: 0.75rem 0.75rem;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--sc-navy);
+  font-family: var(--sc-font-display);
+  font-weight: 700;
+}
+
+.mobile-link.active {
+  background: rgba(18, 122, 226, 0.1);
+  color: var(--sc-primary);
+}
+
+.mobile-cta {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--sc-primary);
+  color: var(--sc-white);
+  text-decoration: none;
+  font-family: var(--sc-font-display);
+  font-weight: 900;
+}
+
+.mobile-cta:hover {
+  background: var(--sc-primary-hover);
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .nav-container {
+    padding: 0.75rem 2.5rem;
+  }
+
+  .nav-menu {
+    display: flex;
+  }
+
+  .contact-button {
+    display: inline-flex;
+  }
+
+  .mobile-toggle {
+    display: none;
+  }
+}
